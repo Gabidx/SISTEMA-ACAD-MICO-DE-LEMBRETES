@@ -1,0 +1,8 @@
+body { font-family: system-ui, Arial, sans-serif; }
+.card { box-shadow: 0 2px 8px rgba(0,0,0,0.05); border: none; }
+.lembrete-data { font-weight: 600; }
+.small-muted { font-size: .85rem; color: #666; }
+@media (max-width: 576px) {
+  .card { padding: 0.75rem; }
+  .lembrete-data { font-size: 0.95rem; }
+}
